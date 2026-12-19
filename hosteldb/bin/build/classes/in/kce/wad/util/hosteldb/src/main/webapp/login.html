@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hostel Login</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef2f7;
+        }
+        .box {
+            background: white;
+            width: 400px;
+            margin: 100px auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+        h2 {
+            color: #315879;
+        }
+        input {
+            width: 100%;
+            padding: 9px;
+            margin: 8px 0 15px;
+            box-sizing: border-box;
+        }
+        button {
+            background: #315879;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Hostel Login</h2>
+
+    <form action="LoginServlet" method="post">
+
+        <label>Username</label>
+        <input type="text" name="username" required>
+
+        <label>Password</label>
+        <input type="password" name="password" required>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <p>New user? <a href="signup.html">Sign up</a></p>
+</div>
+
+</body>
+</html>
